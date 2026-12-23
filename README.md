@@ -65,4 +65,4 @@ Il progetto usava l'API pubblica REST Countries v3.1, che è stata dismessa e or
 
 ## Contesto
 
-Progetto realizzato come esercitazione durante lo stage da sviluppatore web presso Geekcreations S.r.l. (febbraio–marzo 2026).
+Progetto realizzato come esercitazione durante lo stage da sviluppatore web presso GeeksCreations S.r.l. (febbraio–marzo 2026).
